@@ -15,7 +15,7 @@ server/ → Backend
 ## ⚙️ Setup Instructions
 
 ### 1. Clone the repo
-git clone https://github.com/05Anuja/power_sheets.git
+git clone https://github.com/05Anuja/powerlift_sheets.git
 
 ### 2. Install dependencies
 
